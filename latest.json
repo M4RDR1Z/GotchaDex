@@ -1,6 +1,6 @@
 {
- "version": "6.1",
- "apk": "GotchaDex-6.1.apk",
- "size": 3218125,
- "notes": "Ya no se leen páginas web: los sets salen solo de TCGdex. Para importar una lista de una web, cópiala en el navegador y pégala (o hazle una foto). Importar entiende las listas de los Gem Pack de China (01 07/07 · Nombre)."
+ "version": "6.2",
+ "apk": "GotchaDex-6.2.apk",
+ "size": 3220949,
+ "notes": "Sets desde tu ordenador: haz una carpeta con la lista (.txt) y las fotos de las cartas, comprímela en .zip y ábrela en Importar → Abrir archivo. Las fotos se llaman con el número de su carta (12.jpg); en los Gem Pack, una carpeta por Pokémon con 01-07.jpg, 02-07.jpg…"
 }
