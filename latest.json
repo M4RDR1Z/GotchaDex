@@ -1,6 +1,6 @@
 {
- "version": "6.3",
- "apk": "GotchaDex-6.3.apk",
- "size": 3224101,
- "notes": "Elige dónde va cada carta: en Cambiar el orden puedes dejar huecos y mover cartas y huecos al bolsillo que quieras. Cada grupo en su hoja (menú del álbum): cada Pokémon o sección empieza hoja nueva."
+ "version": "6.3.1",
+ "apk": "GotchaDex-6.3.1.apk",
+ "size": 3224185,
+ "notes": "Más fotos para un set del ordenador: en el menú del álbum, Actualizar la lista → Abrir archivo con el .zip nuevo. Actualizar una lista ya no pierde tus huecos, las cartas por hoja, las fechas ni si estaba fijada arriba."
 }
