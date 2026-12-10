@@ -1,6 +1,6 @@
 {
- "version": "6.2",
- "apk": "GotchaDex-6.2.apk",
- "size": 3220949,
- "notes": "Sets desde tu ordenador: haz una carpeta con la lista (.txt) y las fotos de las cartas, comprímela en .zip y ábrela en Importar → Abrir archivo. Las fotos se llaman con el número de su carta (12.jpg); en los Gem Pack, una carpeta por Pokémon con 01-07.jpg, 02-07.jpg…"
+ "version": "6.3",
+ "apk": "GotchaDex-6.3.apk",
+ "size": 3224101,
+ "notes": "Elige dónde va cada carta: en Cambiar el orden puedes dejar huecos y mover cartas y huecos al bolsillo que quieras. Cada grupo en su hoja (menú del álbum): cada Pokémon o sección empieza hoja nueva."
 }
