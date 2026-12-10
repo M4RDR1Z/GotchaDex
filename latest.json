@@ -1,6 +1,6 @@
 {
- "version": "6.0",
- "apk": "GotchaDex-6.0.apk",
- "size": 3293813,
- "notes": "Diseño nuevo: inicio con cabecera de color, álbum más limpio y ficha de la carta más clara. En Ajustes → Aspecto puedes elegir los colores (Pokédex, Índigo, Holo, Pastel o Sencillo). Toca «cartas» o «buscadas» arriba para ver las últimas conseguidas o las que buscas."
+ "version": "6.1",
+ "apk": "GotchaDex-6.1.apk",
+ "size": 3218125,
+ "notes": "Ya no se leen páginas web: los sets salen solo de TCGdex. Para importar una lista de una web, cópiala en el navegador y pégala (o hazle una foto). Importar entiende las listas de los Gem Pack de China (01 07/07 · Nombre)."
 }
