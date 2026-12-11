@@ -1,6 +1,6 @@
 # Política de privacidad de GotchaDex
 
-*Última actualización: 10 de diciembre de 2026 (6.1)*
+*Última actualización: 11 de diciembre de 2026 (6.4)*
 
 GotchaDex es una app para llevar tus colecciones de cartas Pokémon, creada por **M4RDR1Z**.
 Es una app no oficial: no está afiliada a Nintendo ni a The Pokémon Company.
@@ -26,11 +26,11 @@ Si no usas esas funciones, no se envía nada.
 
 ## Conexiones a internet
 
-La app solo **descarga** información pública: listas e imágenes de cartas de TCGdex (y las imágenes de las
-colecciones que se crearon con WikiDex antes de la versión 6.1) y, en la versión de GitHub, el aviso de versiones nuevas desde GitHub. Si tienes
-activado «Avisar de sets nuevos» (Ajustes), una vez al día como mucho la app descarga de TCGdex la lista de sets para
-compararla con la que ya conocía. Al abrir la ficha de una carta del buscador o al ver «todas las cartas de» un
-Pokémon, la app pide esos datos a TCGdex (solo el nombre o el número de la carta, nada tuyo).
+La app solo **descarga** información pública: en las colecciones creadas antes de la versión 6.4 con TCGdex (o con
+WikiDex, antes de la 6.1), las imágenes de sus cartas y, al abrir la ficha de una de ellas, sus datos (solo el número de
+la carta, nada tuyo); y, en la versión de GitHub, el aviso de versiones nuevas desde GitHub. Desde la 6.4 la app ya no
+busca sets ni avisa de sets nuevos: tus colecciones nuevas salen de las listas y fotos que tú importas. Si en una carta
+tuya pulsas «Ficha de TCGdex», la app busca en TCGdex ese nombre de carta (solo el nombre, nada tuyo).
 Esas webs pueden ver, como cualquier web, la dirección
 IP desde la que se conecta el móvil. La app no les envía ningún dato tuyo.
 
@@ -66,7 +66,7 @@ Para cualquier duda: **marcosonlygames@gmail.com** o [github.com/M4RDR1Z/GotchaD
 
 # GotchaDex privacy policy (English)
 
-*Last updated: 10 December 2026*
+*Last updated: 11 December 2026*
 
 GotchaDex is an unofficial, fan-made app by **M4RDR1Z** to track Pokémon card collections.
 
@@ -75,7 +75,7 @@ GotchaDex is an unofficial, fan-made app by **M4RDR1Z** to track Pokémon card c
 - **Checklist photo** and **Scan a card** read text on the device with Google ML Kit (Google Play services). The photo never leaves the
   phone; Google may receive technical diagnostics (device model, OS and app version, latency, errors), encrypted and
   not shared with third parties. See [ML Kit data disclosure](https://developers.google.com/ml-kit/android-data-disclosure).
-- **Internet** is only used to download public card lists and images from TCGdex (and the images of collections created with WikiDex before version 6.1), the list of sets from TCGdex at most once a day if "Tell me about new sets" is on (Settings), card details and "every card of" a Pokémon from TCGdex (only the card's name or number) and, in the GitHub version, update notices from GitHub (they can see your
+- **Internet** is only used, for collections created with TCGdex before version 6.4 (or WikiDex before 6.1), to download their card images and card details (only the card's number); when you tap "TCGdex details" on one of your cards, to search TCGdex for that card name; and, in the GitHub version, update notices from GitHub (they can see your
   IP address like any website). Nothing about you is sent to them.
 - **Camera and photos** use Android's own pickers; no camera or storage permission is requested.
 - **Ratings** (Google Play version): Google Play may show its rating window once; the app never sees your rating.
