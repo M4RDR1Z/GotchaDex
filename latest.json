@@ -1,6 +1,6 @@
 {
- "version": "6.5",
- "apk": "GotchaDex-6.5.apk",
- "size": 3188737,
- "notes": "La app ya no usa TCGdex para nada: tus colecciones salen solo de tus listas y tus fotos. Se borran las colecciones creadas con el buscador de TCGdex (y las imágenes y fichas de TCGdex en las demás); lo tuyo se queda."
+ "version": "6.5.1",
+ "apk": "GotchaDex-6.5.1.apk",
+ "size": 3159585,
+ "notes": "Por dentro: GotchaDex es para uso propio, así que se quita lo que solo servía para Google Play."
 }
