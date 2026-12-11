@@ -1,6 +1,6 @@
 {
- "version": "6.4",
- "apk": "GotchaDex-6.4.apk",
- "size": 3207925,
- "notes": "Las colecciones nuevas se crean con tu lista (.txt, o .zip con las fotos) o vacías: ya no hay buscador de sets. En tus colecciones, Ficha de TCGdex en una carta busca la suya por el nombre y enseña sus ataques, PS y demás."
+ "version": "6.5",
+ "apk": "GotchaDex-6.5.apk",
+ "size": 3188737,
+ "notes": "La app ya no usa TCGdex para nada: tus colecciones salen solo de tus listas y tus fotos. Se borran las colecciones creadas con el buscador de TCGdex (y las imágenes y fichas de TCGdex en las demás); lo tuyo se queda."
 }
