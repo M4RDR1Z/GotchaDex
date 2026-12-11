@@ -35,11 +35,6 @@ GitHub puede ver, como cualquier web, la dirección IP desde la que se conecta e
 Las fotos que haces o eliges se usan solo dentro de la app y se guardan en tu móvil. La app no pide permiso de
 cámara ni de galería: usa las pantallas del propio Android para elegir o hacer la foto.
 
-## Valoraciones (versión de Google Play)
-
-La versión de Google Play puede mostrar, una vez, la ventana de Google Play para valorar la app. La gestiona Google
-Play; la app no ve tu valoración ni tu cuenta.
-
 ## Sugerencias y errores
 
 Si usas «Enviar sugerencia o error», se abre tu correo (dirigido a marcosonlygames@gmail.com) con la versión de la app y el modelo del móvil ya
@@ -73,6 +68,5 @@ GotchaDex is an unofficial, fan-made app by **M4RDR1Z** to track Pokémon card c
   not shared with third parties. See [ML Kit data disclosure](https://developers.google.com/ml-kit/android-data-disclosure).
 - **Internet** is only used, in the GitHub version, to check GitHub for a new version (GitHub can see your IP address like any website). Since 6.5 the app uses no card website at all (no TCGdex). Nothing about you is sent.
 - **Camera and photos** use Android's own pickers; no camera or storage permission is requested.
-- **Ratings** (Google Play version): Google Play may show its rating window once; the app never sees your rating.
 - **Delete your data** by deleting collections in the app or uninstalling it.
 - Contact: **marcosonlygames@gmail.com** or [github.com/M4RDR1Z/GotchaDex/issues](https://github.com/M4RDR1Z/GotchaDex/issues).
